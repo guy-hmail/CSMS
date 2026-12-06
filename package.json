@@ -46,7 +46,7 @@
     "vite": "^6.0.0"
   },
   "dependencies": {
-    "@line/liff": "^2.29.1",
+    "@line/liff": "^2.32.0",
     "@supabase/ssr": "^0.12.3",
     "@supabase/supabase-js": "^2.110.8",
     "pdf-lib": "^1.17.1",
